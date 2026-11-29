@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import logo from '@/assets/sriven-logo.png';
 import { MapPin, Phone, Mail, Clock, Download } from 'lucide-react';
 
-const YAMKAR_APK_URL = '/downloads/yamkar.apk';
+const YAMKAR_APK_URL = '/downloads/yamkar-v2.2.0.apk';
 
 export const Footer = () => {
   return (
@@ -62,7 +62,7 @@ export const Footer = () => {
                   </div>
                   <a
                     href={YAMKAR_APK_URL}
-                    download="Yamkar.apk"
+                    download="yamkar-v2.2.0.apk"
                     aria-label="Download Yamkar App (Android)"
                     className="flex items-start space-x-4 mt-4 text-left"
                   >
