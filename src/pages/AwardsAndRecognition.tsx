@@ -3,7 +3,7 @@ import { Footer } from '@/components/Footer';
 import seven0 from '@/assets/awards/007.jpeg';
 import seven1 from '@/assets/awards/007_1.jpeg';
 import one from '@/assets/awards/1.jpeg';
-import two from '@/assets/awards/2.jpeg';
+// import two from '@/assets/awards/2.jpeg';
 import three from '@/assets/awards/3.jpeg';
 import four from '@/assets/awards/4.jpeg';
 import five from '@/assets/awards/5.jpeg';
@@ -16,7 +16,7 @@ import eight from '@/assets/awards/8.jpeg';
 const AwardsAndRecognition = () => {
   const vibeImages = [
     one,
-    two,
+    // two,
     three,
     four,
     five,
